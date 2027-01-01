@@ -20,7 +20,7 @@ function Projects() {
     },
 
     {
-        id: "P2",
+        id: "P3",
         name: "Management-system",
         status: "completed",
         image: <img src="/img1.jpg" alt="Mtaani" width="245" height="200" style={{
