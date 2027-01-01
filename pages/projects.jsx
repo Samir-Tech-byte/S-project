@@ -43,9 +43,9 @@ function Projects() {
                     title={project.name}
                     status={project.status}
                 />)}
-                
+
             </div>
-<h1>Currrently Learning git and github collaboration <h1/>
+            <h1>Currrently Learning git and github collaboration</h1>
         </div>
     )
 }
