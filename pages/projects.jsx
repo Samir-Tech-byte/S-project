@@ -17,9 +17,16 @@ function Projects() {
         image: <img src="/img1.jpg" alt="Mtaani" width="245" height="200" style={{
             objectFit: "cover", borderTopLeftRadius: "10px", borderTopRightRadius: "10px"
         }} />
+    },
+
+    {
+        id: "P2",
+        name: "Management-system",
+        status: "completed",
+        image: <img src="/img1.jpg" alt="Mtaani" width="245" height="200" style={{
+            objectFit: "cover", borderTopLeftRadius: "10px", borderTopRightRadius: "10px"
+        }} />
     }
-
-
     ];
 
     const [selectedProject, setSelectedProject] = useState(null)
@@ -36,8 +43,9 @@ function Projects() {
                     title={project.name}
                     status={project.status}
                 />)}
+                
             </div>
-
+<h1>Currrently Learning git and github collaboration <h1/>
         </div>
     )
 }
