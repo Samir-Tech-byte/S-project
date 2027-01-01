@@ -1,0 +1,64 @@
+:root {
+  /* Backgrounds */
+  --bg-primary: #0e151f;
+  --bg-secondary: #0e151f;
+  display: flex;
+  flex-direction: column;
+
+
+
+  /* Colours */
+  --color-primary: #2563EB;
+  --color-text: #F8FAFC;
+  --color-muted: #94A3B8;
+  --color-border: #0e151f;
+
+  /* Typography */
+  --font-heading: "Space Grotesk", sans-serif;
+  --font-body: "Inter", sans-serif;
+
+  /* Layout */
+  --container-width: 1200px;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--font-heading);
+}
+
+p {
+  font-family: var(--font-body);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--bg-primary);
+  color: var(--color-text);
+  font-family: var(--font-body);
+  line-height: 1.6;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button {
+  font: inherit;
+  cursor: pointer;
+}
